@@ -1,6 +1,4 @@
-﻿namespace advent_of_code_2026.Day2;
-
-public static class Day2
+﻿public static class Day2
 {
 	public static async Task Execute()
 	{
