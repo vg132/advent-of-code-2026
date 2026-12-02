@@ -23,7 +23,7 @@ public static class Day2
 		//var destinations = await File.ReadAllTextAsync(AppContext.BaseDirectory + @"Day2\Example.txt");
 		var newDestinations = "";
 
-		var stops = "oygbvr".Reverse();
+		var stops = "rvbgyo";
 		foreach (var stop in stops)
 		{
 			newDestinations += new string(Enumerable.Repeat(stop, destinations.Count(item => item == stop)).ToArray());
